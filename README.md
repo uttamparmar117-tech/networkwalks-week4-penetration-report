@@ -69,7 +69,7 @@ Screenshots of the assessment are available in the `screenshots` folder.
 
 The complete penetration testing report is available here:
 
-[📥 View Full Project Report](reports/Uttam_Parmar_Penetration_Testing_Report_30_Nov_2026_LAYOUT_MATCH.pdf)
+[📥 View Full Project Report](reports/Uttam_Parmar_Penetration_Testing_Report.pdf)
 
 ## 💡 Recommendations
 
